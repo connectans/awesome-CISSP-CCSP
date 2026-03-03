@@ -34,7 +34,7 @@ As you progress through your preparation, use these notes section to jolt down i
 
 Remember, this training is not just about passing the exam; it’s about building a strong foundation in information security that you can leverage throughout your career. Let’s get started!
 
-Following my study for CISSP and CCSP exam and passing successfully in first attempt only doing self study I noticed a lot of aspirants struggle with notes to comb through the vast information. While there are lot of video tutorials and study books it boils down to core concepts and notes to clear the exams. Consolidating all the notes and materials I could from my end and encourage other to add.
+Following my study for CISSP and CCSP exam and passing successfully in first attempt only doing self study I noticed a lot of aspirants struggle with notes to comb through the vast information. While there are lot of video tutorials and study books it boils down to core concepts and notes to clear the exams. Consolidating all the notes and materials I could from my end and encourage other to add..
 
 Important books references apart from official guides.
 
