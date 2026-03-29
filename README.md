@@ -69,4 +69,11 @@ Important books references apart from official guides.
 | CCSP Space Notes | [Link](https://github.com/amar3181/awesome-CISSP/files/7920303/CCSP_Spaces_Notes.pdf) |
 | CIRRUS CCSP | [Link](https://github.com/amar3181/awesome-CISSP/files/7920300/CIRRUS-8000-ft-of-CCSP-Course.pdf) |
 
+-----------------
+## Free Practice Questions
+| Certification | Practice Questions |
+|--|--|
+| CISSP | [ExamCert - Free CISSP Practice Questions](https://www.examcert.app/exams/cissp/) |
+| CCSP | [ExamCert - Free CCSP Practice Questions](https://www.examcert.app/exams/ccsp/) |
+
 > *Credits to all the authors. All files shared here are freely available over internet and I have merely consolidated it.*
