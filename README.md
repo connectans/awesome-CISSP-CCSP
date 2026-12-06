@@ -60,6 +60,7 @@ Important books references apart from official guides.
 | CISSP Cornell Study Guides |[Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/Cissp%20Cornell%20Notes%20Domain%201%20.pdf) [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/CISSP%20Cornell%20Notes%20Domain%202.pdf) [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/CISSP%20Cornell%20Notes%20Domain%203.pdf)  |
 | CISSP Handwritten Notes | [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/handwritten%20notes/HWN-pages-1.pdf) [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/handwritten%20notes/HWN-pages-2.pdf) [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/handwritten%20notes/HWN-pages-3.pdf)  |
 | CISSP Study Guide (John) | [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/CISSP%20Study%20Guide.pdf) |
+| CISSP & CCSP Framework and Security Rules Index (Free, Ad-Free) | [Link](https://voraprep.com/rules?kingdom=cyber) |
 -----------------
 ## CCSP
 **NOTES REFERENCES:**
