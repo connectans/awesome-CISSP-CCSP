@@ -60,6 +60,7 @@ Important books references apart from official guides.
 | CISSP Cornell Study Guides |[Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/Cissp%20Cornell%20Notes%20Domain%201%20.pdf) [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/CISSP%20Cornell%20Notes%20Domain%202.pdf) [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/CISSP%20Cornell%20Notes%20Domain%203.pdf)  |
 | CISSP Handwritten Notes | [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/handwritten%20notes/HWN-pages-1.pdf) [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/handwritten%20notes/HWN-pages-2.pdf) [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/handwritten%20notes/HWN-pages-3.pdf)  |
 | CISSP Study Guide (John) | [Link](https://github.com/connectans/awesome-CISSP-CCSP/blob/main/asset/CISSP%20Study%20Guide.pdf) |
+| CISSP practice test, 100 questions with a reason and a public source for every answer (free, no sign-up) | [Link](https://cyberjobs.cc/cybersecurity-practice-tests/cissp?utm_source=github&utm_medium=list&utm_campaign=awesome-cissp-ccsp) |
 -----------------
 ## CCSP
 **NOTES REFERENCES:**
@@ -68,5 +69,6 @@ Important books references apart from official guides.
 | CCSP CheatSheet | [Link](https://github.com/amar3181/awesome-CISSP/files/7920302/CCSP.cheatsheets.04-2021.pdf) |
 | CCSP Space Notes | [Link](https://github.com/amar3181/awesome-CISSP/files/7920303/CCSP_Spaces_Notes.pdf) |
 | CIRRUS CCSP | [Link](https://github.com/amar3181/awesome-CISSP/files/7920300/CIRRUS-8000-ft-of-CCSP-Course.pdf) |
+| CCSP practice test, 55 questions with a reason and a public source for every answer (free, no sign-up) | [Link](https://cyberjobs.cc/cybersecurity-practice-tests/ccsp?utm_source=github&utm_medium=list&utm_campaign=awesome-cissp-ccsp) |
 
 > *Credits to all the authors. All files shared here are freely available over internet and I have merely consolidated it.*
